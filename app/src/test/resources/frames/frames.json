@@ -1,0 +1,74 @@
+[
+ {
+  "file": "wall_01.bin",
+  "scene": "plain wall with pieces of foil",
+  "spot_xy": [
+   128,
+   96
+  ],
+  "spot_raw": 18720.2,
+  "spot_c_formula": 19.35,
+  "min_raw": 18712,
+  "max_raw": 18824,
+  "max_xy": [
+   255,
+   183
+  ],
+  "max_c_formula": 20.98,
+  "mean_raw": 18757.2
+ },
+ {
+  "file": "iron_01.bin",
+  "scene": "iron",
+  "spot_xy": [
+   116,
+   64
+  ],
+  "spot_raw": 25827.0,
+  "spot_c_formula": 130.4,
+  "min_raw": 19148,
+  "max_raw": 27032,
+  "max_xy": [
+   117,
+   64
+  ],
+  "max_c_formula": 149.23,
+  "mean_raw": 19482.8
+ },
+ {
+  "file": "iron_02.bin",
+  "scene": "iron",
+  "spot_xy": [
+   106,
+   58
+  ],
+  "spot_raw": 29111.8,
+  "spot_c_formula": 181.72,
+  "min_raw": 19172,
+  "max_raw": 29328,
+  "max_xy": [
+   102,
+   56
+  ],
+  "max_c_formula": 185.1,
+  "mean_raw": 19606.3
+ },
+ {
+  "file": "iron_low_02.bin",
+  "scene": "iron_low",
+  "spot_xy": [
+   131,
+   20
+  ],
+  "spot_raw": 27461.6,
+  "spot_c_formula": 155.94,
+  "min_raw": 19092,
+  "max_raw": 29628,
+  "max_xy": [
+   131,
+   19
+  ],
+  "max_c_formula": 189.79,
+  "mean_raw": 19415.1
+ }
+]
