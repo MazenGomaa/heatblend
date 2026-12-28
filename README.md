@@ -7,6 +7,8 @@ temperatures, takes photos and videos, and blends the thermal picture with the p
 
 **This is a beta.** It is an independent project, not made or supported by UNI-T.
 
+<img src="docs/images/landscape.jpg" width="800" alt="Live view with the phone sideways: thermal picture, measuring tools and readings">
+
 ## Why this app
 
 The camera's own app has few options, a poor blend with the phone camera, no calibration, and feels slow. HeatBlend was
@@ -26,6 +28,15 @@ started to get more out of the same camera.
 - **Extras:** a temperature log with a graph and CSV export, the difference from a reference picture, and a focus aid for
   the camera's focus ring.
 - **Private:** the app has no internet permission. Nothing leaves the phone unless you share it.
+
+## Pictures
+
+| Measuring | Blend with the phone's camera | Temperature log | A saved photo |
+|---|---|---|---|
+| <img src="docs/images/measure.jpg" width="200" alt="Spots, a line, a box and a circle with their readings"> | <img src="docs/images/blend_mix.jpg" width="200" alt="Thermal picture mixed with the phone's camera"> | <img src="docs/images/log.jpg" width="200" alt="Temperature log with its graph"> | <img src="docs/images/viewer.jpg" width="200" alt="A saved photo opened in the gallery"> |
+
+All pictures show the same plain wall with small pieces of foil on it. The colours look strong because the whole wall is
+within about 2 °C. The curve in the log is example data.
 
 ## What you need
 
