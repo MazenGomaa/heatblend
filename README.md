@@ -113,7 +113,7 @@ within about 2 °C. The curve in the log is example data.
 1. Download the APK from [Releases](../../releases) and open it on the phone. Android asks you to allow installing from
    this source.
 2. Plug in the camera and allow the app to use it.
-3. The picture appears after about 4 seconds. Wait about 45 seconds before you trust a reading: the camera is still
+3. The picture appears after about 10 seconds. Wait about 45 seconds before you trust a reading: the camera is still
    settling.
 
 ## Good to know
